@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3*** Coffee & Bar | Serving Those Who Serve</title>
+    <style>
+        :root {
+            --primary-blue: #0B2240;
+            --gold: #C5A059;
+            --dark-gray: #1A1A1A;
+            --light-gray: #F5F5F5;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-gray);
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary-blue);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 5px solid var(--gold);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3.5rem;
+            letter-spacing: 3px;
+            color: var(--gold);
+        }
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.2rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+        nav {
+            background-color: var(--dark-gray);
+            text-align: center;
+            padding: 0.5rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1.5rem;
+            margin: 0 0.5rem;
+            font-weight: bold;
+            display: inline-block;
+        }
+        nav a:hover {
+            color: var(--gold);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            background: white;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 6px solid var(--primary-blue);
+        }
+        h2 {
+            color: var(--primary-blue);
+            margin-top: 0;
+            border-bottom: 2px solid var(--light-gray);
+            padding-bottom: 0.5rem;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+        .menu-category {
+            background: var(--light-gray);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-top: 3px solid var(--gold);
+        }
+        .menu-category h3 {
+            margin-top: 0;
+            color: var(--primary-blue);
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.8rem;
+            font-weight: bold;
+        }
+        .menu-item span.desc {
+            display: block;
+            font-weight: normal;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .badge {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 0.2rem 0.5rem;
+            font-size: 0.8rem;
+            border-radius: 4px;
+            vertical-align: middle;
+        }
+        footer {
+            background-color: var(--dark-gray);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+            border-top: 4px solid var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>3***</h1>
+        <p>Premium Coffee Bar & Lounge | Dedicated to Duty & Relaxation</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#menu">The Menu</a>
+        <a href="#hours">Operations & Location</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>About 3***</h2>
+            <p>Welcome to <strong>3***</strong>, a specialized coffee bar and lounge conceptualized specifically for law enforcement professionals and distinguished guests. We provide a secure, respectful, and high-caliber environment to unwind after a demanding shift.</p>
+            <p>Our operations are strictly tailored to quality over quantity: elite espresso blends, 100% natural soft drinks, curated beers, and professionally certified cocktails designed by expert mixologists.</p>
+        </section>
+
+        <section id="menu">
+            <h2>Our Specialized Operations Menu</h2>
+            <p>Crafted for purity, energy, and precision.</p>
+            
+            <div class="menu-grid">
+                <!-- Coffee Block -->
+                <div class="menu-category">
+                    <h3>☕ Craft Coffee</h3>
+                    <div class="menu-item">
+                        <span>Tactical Espresso</span>
+                        <span>$3.50</span>
+                    </div>
+                    <span class="desc">Double shot, dark roast, maximum alertness.</span>
+                    <hr>
+                    <div class="menu-item">
+                        <span>Shift-Change Latte</span>
+                        <span>$4.50</span>
+                    </div>
+                    <span class="desc">Smooth espresso with perfectly steamed milk.</span>
+                </div>
+
+                <!-- Natural Soft Drinks Block -->
+                <div class="menu-category">
+                    <h3>🌱 Natural Soft Drinks</h3>
+                    <div class="menu-item">
+                        <span>Pure Pressed Ginger Ale</span>
+                        <span>$4.00</span>
+                    </div>
+                    <span class="desc">100% real organic ginger root, sparkling water, raw honey.</span>
+                    <hr>
+                    <div class="menu-item">
+                        <span>Cold-Pressed Citrus Blast</span>
+                        <span>$5.00</span>
+                    </div>
+                    <span class="desc">Freshly squeezed orange, lime, and grapefruit juices.</span>
+                </div>
+
+                <!-- Beer & Certified Cocktails Block -->
+                <div class="menu-category">
+                    <h3>🍺 Hard Drinks & Certified Cocktails</h3>
+                    <div class="menu-item">
+                        <span>Premium House Beer</span>
+                        <span>$6.00</span>
+                    </div>
+                    <span class="desc">Our exclusive selection of ice-cold local and imported beers.</span>
+                    <hr>
+                    <div class="menu-item">
+                        <span>The 3*** Old Fashioned <span class="badge">Certified</span></span>
+                        <span>$12.00</span>
+                    </div>
+                    <span class="desc">Certified master-mixologist recipe featuring top-shelf bourbon.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="hours">
+            <h2>Location & Operational Hours</h2>
+            <p><strong>Status:</strong> Open 24/7 for active duty drop-ins and scheduled lounge operations.</p>
+            <p><strong>Location:</strong> Main Precinct Sector / Hotel Grounds Lounge</p>
+            <p><em>Note: Proper identification or credentials yield a 10% courtesy discount at checkout.</em></p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 3*** Coffee Bar. All Rights Reserved. Serving Those Who Protect.</p>
+    </footer>
+
+</body>
+</html>
